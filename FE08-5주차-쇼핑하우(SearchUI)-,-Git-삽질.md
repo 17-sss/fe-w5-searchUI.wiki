@@ -1,7 +1,6 @@
 ## 쇼핑하우(SearchUI) - Git 삽질
 
-### Git 작업내역 및 관련 링크
-**> 이번 미션에서 예전 쇼핑하우 (3주차)꺼를 불러올 일이 생겨서 서칭**      
+### **1**. 이번 미션에서 예전 쇼핑하우 (3주차)꺼를 불러올 일이 생겨서 서칭
 - remote
     - [리모트 저장소 저장소 추가하는 법](https://velog.io/@leyuri/Git-remote-리모트-저장소-저장소-추가하는-법)
     - [Github 깃허브 원격 remote origin 삭제하는 방법](https://0urtrees.tistory.com/41)
